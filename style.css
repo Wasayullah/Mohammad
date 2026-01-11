@@ -1,0 +1,123 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.v{
+   margin-right:11px;
+   margin-left:11px;
+}
+h1{
+  color: blueviolet;
+  background-color: yellow;
+  border: 4px dotted mediumblue;
+  border-radius: 38px;
+  font-family: cursive;
+  font-size: 49px;
+}
+h1:hover{
+  color: Blue;
+  background-color: gold;
+  border: 4px dotted black;
+
+
+}
+.container {
+  text-align: center;
+  background-color: aqua;
+  border-radius: 22px;
+  height: 40em;
+  background-color: #284fe3;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  margin-left: 16px;
+  margin-right: 16px;
+  border-radius: 15px; 
+  font-family:cursive;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  border-radius: 15px;
+  background: linear-gradient(to bottom right, #795252, #26b81f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 5em;
+  transition-duration: 0.01s;
+  cursor: pointer;
+}
+.box:hover{
+  /* color: #1e68cf9d; */
+  /* width: 106px ; */
+  /* height: 105px; */
+  padding: 3px;
+}
+
+button {
+  margin-top: 8px;
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: #7bc32f;
+  color: rgb(72 121 215);
+  border: 3px solid green;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: larger;
+}
+
+button:hover {
+  background-color: #cccf1e;
+}
+/* Other CSS remains the same */
+
+.winner-dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: radial-gradient(circle, #cdf14b75, #f1140cb0);
+  width: 5em;
+  border-radius: 40%;
+  padding: 20px;
+  color: rgb(245, 222, 12);
+  font-weight: 400;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  
+  /* font-size: larger; */
+  font-size: 40px;
+  box-shadow: 0 4px 8px rgba(161, 17, 17, 0.4);
+}
+body {
+  font-family:Arial, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(to bottom right, #4383e7, #f377f5);
+}
+
+.container {
+  text-align: center;
+    
+    position: relative;
+    /* left: 8vw; */
+}
+footer {
+    position: relative;
+    top: -4px;
+    /* right: em; */
+    color: antiquewhite;
+    /* font-size: large; */
+} 
+
+/* Other CSS remains the same */
